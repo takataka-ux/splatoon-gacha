@@ -11,7 +11,11 @@ const {
   ChannelType
 } = require("discord.js");
 
-const config = require("./config.json");
+const config = {
+  token: process.env.token,
+  clientId: process.env.clientId,
+  guildId: process.env.guildId
+};
 
 const client = new Client({
   intents: [GatewayIntentBits.Guilds, GatewayIntentBits.DirectMessages],
